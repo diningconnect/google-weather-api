@@ -1,11 +1,10 @@
 # @diningconnect/google-weather-api
 
-[![npm version](https://img.shields.io/npm/v/@diningconnect/google-weather-api.svg)](https://www.npmjs.com/package/@diningconnect/google-weather-api)
+[![GitHub Package](https://img.shields.io/github/v/release/diningconnect/google-weather-api?label=github%20package)](https://github.com/diningconnect/google-weather-api/pkgs/npm/google-weather-api)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.5-blue.svg)](https://www.typescriptlang.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-%3E%3D18-green.svg)](https://nodejs.org/)
 [![Build Status](https://img.shields.io/github/actions/workflow/status/diningconnect/google-weather-api/ci.yml?branch=main)](https://github.com/diningconnect/google-weather-api/actions)
-[![Code Coverage](https://img.shields.io/codecov/c/github/diningconnect/google-weather-api)](https://codecov.io/gh/diningconnect/google-weather-api)
 
 A fully typed TypeScript client for the [Google Weather API](https://developers.google.com/maps/documentation/weather).
 
