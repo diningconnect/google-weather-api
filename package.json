@@ -4,15 +4,41 @@
   "description": "TypeScript client for Google Weather API",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
   "scripts": {
     "build": "tsc",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/diningconnect/google-weather-api.git"
+  },
+  "keywords": [
+    "google",
+    "weather",
+    "api",
+    "typescript",
+    "forecast"
+  ],
+  "author": "DiningConnect",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/diningconnect/google-weather-api/issues"
+  },
+  "homepage": "https://github.com/diningconnect/google-weather-api#readme",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "engines": {
+    "node": ">=18"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
     "typescript": "^5.5.3",
     "vitest": "^4.0.14"
-  },
-  "private": true
+  }
 }
